@@ -2,4 +2,4 @@
 
 ## Diagrams
 
-* Data Model
+* [Data Model](https://github.com/masriamir/umbra/wiki/Data-Model)
